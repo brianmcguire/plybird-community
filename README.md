@@ -4,12 +4,16 @@ Plybird brings your coding agents together on your Mac. You can follow a fix, se
 
 **[Join the beta](https://activa.studio/plybird#beta)** · [Report a bug](https://github.com/brianmcguire/plybird-community/issues/new?template=bug.yml) · [Request a feature](https://github.com/brianmcguire/plybird-community/issues/new?template=feature.yml) · [Browse feedback](https://github.com/brianmcguire/plybird-community/issues)
 
-[![Plybird overview featuring coding agents, local LoRA training and Preflight reviews](media/cover.jpg)](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Overview.mp4)
+[![Watch the Plybird overview on Activa Studio](media/cover.jpg)](https://activa.studio/plybird#film)
 
-**[Plybird overview · 1 min 50 sec](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Overview.mp4)** · [Captions](media/Plybird-Overview.vtt)  
-**[Team Activity · 24 sec](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Team-Activity.mp4)** · [Captions](media/Plybird-Team-Activity.vtt)
+**[Watch the website edition on Activa Studio](https://activa.studio/plybird#film)** · 1 min 50 sec
 
-Both videos are MP4s. You can also [watch the website edition in your browser](https://activa.studio/plybird#film).
+To watch offline, download either video and its English captions.
+
+| Video | 1080p MP4 | Captions |
+| --- | --- | --- |
+| Plybird overview · 1 min 50 sec | [Download 36 MB](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Overview.mp4) | [English VTT](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Overview.vtt) |
+| Team Activity · 24 sec | [Download 7 MB](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Team-Activity.mp4) | [English VTT](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Team-Activity.vtt) |
 
 ## A fix that still needs an iPhone screenshot
 
