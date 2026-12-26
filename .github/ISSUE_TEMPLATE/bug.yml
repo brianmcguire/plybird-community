@@ -1,0 +1,49 @@
+name: Report a bug
+description: Tell us what went wrong in Plybird and how we can reproduce it.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Anyone can read this report.** Leave out private code, messages, account details, file paths, keys and logs. Crop sensitive information out of screenshots. For security concerns, [contact us privately](https://github.com/brianmcguire/plybird-community/blob/main/SECURITY.md).
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where did you see the problem?
+      options:
+        - Mac
+        - iPhone
+        - iPad
+        - Pairing or sync between devices
+        - Website or beta registration
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Plybird build and operating system, if known
+      description: For a pairing issue, include both devices. Leave out device IDs.
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you doing?
+      description: List the steps we can try with a sample project.
+      placeholder: |
+        1. Open Team Activity on the Mac.
+        2. Select a request on the paired iPhone.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: If you can reproduce it, tell us how often.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
