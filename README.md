@@ -2,13 +2,21 @@
 
 Plybird is a multi-agent IDE for Mac. Run Codex and Claude Code side by side, review changes across Git worktrees and pick up the same thread on a paired iPhone or iPad. In Model Studio, you can fine-tune a local model on your own hardware.
 
-**[Join the beta](https://activa.studio/plybird#beta)** · [Report a bug](https://github.com/brianmcguire/plybird-community/issues/new?template=bug.yml) · [Request a feature](https://github.com/brianmcguire/plybird-community/issues/new?template=feature.yml) · [Browse feedback](https://github.com/brianmcguire/plybird-community/issues)
+**[Join the Beta](https://www.activa.studio/plybird#beta)** · [Report a bug](https://github.com/brianmcguire/plybird-community/issues/new?template=bug.yml) · [Request a feature](https://github.com/brianmcguire/plybird-community/issues/new?template=feature.yml) · [Browse feedback](https://github.com/brianmcguire/plybird-community/issues)
+
+## Hands-on demo
+
+**[Watch Plybird in Action](https://youtu.be/NS1HSkdR0qM)** · 8 min 19 sec · [Follow the steps and read the transcript](https://www.activa.studio/plybird#flightcheck)
+
+Start with three AI bots and a blank project. Kestrel leads the review, Finch proposes a plan and Heron challenges it. While Codex builds Flightcheck, an offline release checklist, train a local model to spot missing release requirements. Then try two release IDs to check that each keeps its own results.
+
+## Plybird overview
 
 [![Watch the Plybird overview on YouTube. Build. Train. Release.](media/cover.jpg)](https://activa.studio/plybird/video)
 
-**[Watch the latest overview on YouTube](https://activa.studio/plybird/video)** · 2 min 30 sec · [Watch with the visual transcript](https://activa.studio/plybird#film)
+**[Watch the full overview on YouTube](https://activa.studio/plybird/video)** · 2 min 30 sec · [Watch with the visual transcript](https://www.activa.studio/plybird#film)
 
-Jump to [parallel agents and the terminal at 0:55](https://www.youtube.com/watch?v=FBtmlPs-I8w&t=55s) · [Team Activity at 1:12](https://www.youtube.com/watch?v=FBtmlPs-I8w&t=72s) · [local fine-tuning at 1:45](https://www.youtube.com/watch?v=FBtmlPs-I8w&t=105s)
+Jump to [setting up AI bots at 0:29](https://www.youtube.com/watch?v=oFKH_IwDdk4&t=29s) · [parallel agents and the terminal at 0:55](https://www.youtube.com/watch?v=oFKH_IwDdk4&t=55s) · [Team Activity at 1:12](https://www.youtube.com/watch?v=oFKH_IwDdk4&t=72s) · [Model Studio at 1:39](https://www.youtube.com/watch?v=oFKH_IwDdk4&t=99s)
 
 ## One fix across several threads
 
@@ -45,24 +53,25 @@ Teach a model to flag a missing approval in a release review. LoRA trains a smal
 *Screenshots show fictional projects on Mac and in the iOS Simulator. Training screens illustrate separate sample runs. Select any image to see it full size.*
 
 <details>
-<summary><strong>Downloads, credits and a second example</strong></summary>
+<summary><strong>Video downloads, captions and credits</strong></summary>
 
 For offline viewing, download a video and the matching English captions.
 
 | Video | 1080p MP4 | Captions |
 | --- | --- | --- |
-| Plybird overview · 2 min 30 sec | [Download 59 MB](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Overview.mp4) | [English VTT](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Overview.vtt) |
+| Watch Plybird in Action · 8 min 19 sec | [Download 40 MB](https://www.activa.studio/assets/plybird/flightcheck.mp4?v=30e4b2cdf3) | [English VTT](https://www.activa.studio/assets/plybird/flightcheck-en.vtt?v=ee52595f62) |
+| Plybird overview · 2 min 30 sec | [Download 49 MB](https://www.activa.studio/assets/plybird/refresh/build75/overview-v25/Plybird-Overview.mp4?v=4dcb6bbb1f) | [English VTT](https://www.activa.studio/assets/plybird/refresh/build75/overview-v25/plybird-en.vtt?v=15bfebc5b1) |
 | Team Activity · 24 sec | [Download 7 MB](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Team-Activity.mp4) | [English VTT](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Team-Activity.vtt) |
 
 The short clip follows a separate example. A calendar app’s Save button gets cut off at larger text sizes. [Compare two proposed fixes on Mac](media/mac-compare.png) and [see the missing screenshot request in Decision Center on iPhone](media/iphone-decision.png).
 
-Overview credits include “Drive” by OpenAI Sound, a training diagram rendered with [Archify](media/Archify-credit.txt) and an icon from [Lobe Icons](media/LICENSE-LobeIcons.txt).
+The tutorial and overview use original music created with OpenAI Sound. The overview includes a training diagram rendered with [Archify](media/Archify-credit.txt) and an icon from [Lobe Icons](media/LICENSE-LobeIcons.txt).
 
 </details>
 
 ## Trying the beta
 
-[Register with Activa Studio](https://activa.studio/plybird#beta) and choose the platform you use. We’ll email you when a spot opens. You don’t need a GitHub account to register.
+[Register with Activa Studio](https://www.activa.studio/plybird#beta) and choose the platform you use. We’re starting with five Mac developers and will email invitations directly. You don’t need a GitHub account to register.
 
 If something breaks, [tell us what you did and what happened](https://github.com/brianmcguire/plybird-community/issues/new?template=bug.yml). If you want Plybird to work differently, [describe what you’re trying to do](https://github.com/brianmcguire/plybird-community/issues/new?template=feature.yml).
 
