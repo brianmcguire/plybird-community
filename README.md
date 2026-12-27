@@ -1,43 +1,62 @@
 # Plybird
 
-Plybird brings your coding agents together on your Mac. You can follow a fix, see what each agent checked and respond from a paired iPhone or iPad.
+Plybird is a multi-agent IDE for Mac. Run Codex and Claude Code side by side, review changes across Git worktrees and pick up the same thread on a paired iPhone or iPad. In Model Studio, you can fine-tune a local model on your own hardware.
 
 **[Join the beta](https://activa.studio/plybird#beta)** · [Report a bug](https://github.com/brianmcguire/plybird-community/issues/new?template=bug.yml) · [Request a feature](https://github.com/brianmcguire/plybird-community/issues/new?template=feature.yml) · [Browse feedback](https://github.com/brianmcguire/plybird-community/issues)
 
-[![Watch the Plybird overview on Activa Studio](media/cover.jpg)](https://activa.studio/plybird#film)
+[![Watch the Plybird overview on YouTube. Build. Train. Release.](media/cover.jpg)](https://activa.studio/plybird/video)
 
-**[Watch the website edition on Activa Studio](https://activa.studio/plybird#film)** · 1 min 50 sec
+**[Watch the latest overview on YouTube](https://activa.studio/plybird/video)** · 2 min 30 sec · [Watch with the visual transcript](https://activa.studio/plybird#film)
 
-To watch offline, download either video and its English captions.
+Jump to [parallel agents and the terminal at 0:55](https://www.youtube.com/watch?v=FBtmlPs-I8w&t=55s) · [Team Activity at 1:12](https://www.youtube.com/watch?v=FBtmlPs-I8w&t=72s) · [local fine-tuning at 1:45](https://www.youtube.com/watch?v=FBtmlPs-I8w&t=105s)
+
+## One fix across several threads
+
+A hiker saves a map in Ridgeway, a sample trail app. The moment the phone loses signal, the map goes blank. Claude Code spots a network check that runs too early. Codex changes the app to open the saved map first. You can watch the tests run in the terminal alongside both conversations.
+
+[![Codex works on the offline fix, Claude Code tests an interrupted download and Bash shows eight passing checks](media/mac-terminal.png)](media/mac-terminal.png)
+
+[See the handoff](media/mac-threads.png) · [Open the four-thread view](media/mac-four-threads.png) · [Check overlapping edits in Merge Radar](media/mac-radar.png)
+
+## See what still needs your attention
+
+Kestrel, Plybird’s AI project manager, asks two specialists to review the fix. Heron spots a gap in the tests. Nobody has reopened the app in airplane mode. Finch suggests asking Iris to try it on her phone.
+
+[![Team Activity on Mac shows Kestrel bringing together findings from Heron and Finch](media/mac-activity.png)](media/mac-activity.png)
+
+[Set up the project bots](media/mac-bots.png) · [Follow the thread on iPhone](media/iphone-threads.png)
+
+On a paired phone, open **Needs you** to find pending reviews. The wider iPhone Duo layout shows Heron’s assignment and the steps behind the recommendation.
+
+<p>
+  <a href="media/duo-member.png"><img src="media/duo-member.png" width="73%" alt="Heron’s assignment, review steps and handoff to Kestrel on the wide iPhone Duo layout"></a>
+  <a href="media/iphone-needs.png"><img src="media/iphone-needs.png" width="23.5%" alt="Needs you on iPhone lists the saved map fix and the airplane mode test"></a>
+</p>
+
+## Fine-tune a model in Model Studio
+
+Teach a model to flag a missing approval in a release review. LoRA trains a small adapter from example reviews while keeping the original model intact. Train on Apple silicon or a compatible NVIDIA Linux host and follow progress on a paired phone.
+
+<p>
+  <a href="media/mac-training.png"><img src="media/mac-training.png" width="73%" alt="Model Studio on Mac shows a sample LoRA run with a training loss chart"></a>
+  <a href="media/iphone-training.png"><img src="media/iphone-training.png" width="23%" alt="Remote controls for a sample training run on a paired Mac, viewed from iPhone"></a>
+</p>
+
+*Screenshots show fictional projects on Mac and in the iOS Simulator. Training screens illustrate separate sample runs. Select any image to see it full size.*
+
+<details>
+<summary><strong>Downloads, credits and a second example</strong></summary>
+
+For offline viewing, download a video and the matching English captions.
 
 | Video | 1080p MP4 | Captions |
 | --- | --- | --- |
-| Plybird overview · 1 min 50 sec | [Download 36 MB](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Overview.mp4) | [English VTT](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Overview.vtt) |
+| Plybird overview · 2 min 30 sec | [Download 59 MB](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Overview.mp4) | [English VTT](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Overview.vtt) |
 | Team Activity · 24 sec | [Download 7 MB](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Team-Activity.mp4) | [English VTT](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Team-Activity.vtt) |
 
-## A fix that still needs an iPhone screenshot
+The short clip follows a separate example. A calendar app’s Save button gets cut off at larger text sizes. [Compare two proposed fixes on Mac](media/mac-compare.png) and [see the missing screenshot request in Decision Center on iPhone](media/iphone-decision.png).
 
-The Save button in a calendar app gets cut off when someone turns up the text size. The fix passes all six Mac checks. We still need to see whether the whole button fits on a small iPhone.
-
-**On the Mac**, Kestrel, the project manager bot, pulls together two replies. Heron points out which check is missing. Finch asks the mobile team for a screenshot.
-
-[![Mac Team Activity shows Kestrel collecting Heron’s findings and Finch’s request for a screenshot](media/mac-activity.png)](media/mac-activity.png)
-
-**On your phone**, open the orange **Needs you** badge to see what’s waiting. You can read the review and ask for a screenshot at the largest text size before you approve the fix.
-
-<p>
-  <a href="media/duo-member.png"><img src="media/duo-member.png" width="73%" alt="Wide iPhone Duo layout showing Heron’s assignment, review steps and findings"></a>
-  <a href="media/iphone-decision.png"><img src="media/iphone-decision.png" width="23.5%" alt="Decision Center on iPhone with the request to check the Save button"></a>
-</p>
-
-*The screenshots show a sample project on Mac and in the iOS Simulator. The wider view shows the iPhone Duo layout. Select any screenshot to see it full size.*
-
-<details>
-<summary><strong>Model Studio on Mac</strong></summary>
-
-You can also use example reviews to fine-tune a model on your own hardware. Model Studio lets you choose a compatible Mac or NVIDIA Linux host, train a LoRA adapter and compare the replies with the original model. A paired phone can follow the training run.
-
-[![Model Studio on Mac showing a sample training run, progress and a training loss chart](media/mac-training.png)](media/mac-training.png)
+Overview credits include “Drive” by OpenAI Sound, a training diagram rendered with [Archify](media/Archify-credit.txt) and an icon from [Lobe Icons](media/LICENSE-LobeIcons.txt).
 
 </details>
 
