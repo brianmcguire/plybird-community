@@ -6,17 +6,17 @@ Plybird is a multi-agent IDE for Mac. Run Codex and Claude Code side by side, re
 
 ## Hands-on demo
 
-**[Watch Plybird in Action](https://youtu.be/NS1HSkdR0qM)** · 8 min 19 sec · [Follow the steps and read the transcript](https://www.activa.studio/plybird#flightcheck)
+**[Watch Plybird in Action](https://youtu.be/iuicGQICSxg)** · 6 min 9 sec · [Follow the steps and read the transcript](https://www.activa.studio/plybird#flightcheck)
 
-Start with three AI bots and a blank project. Kestrel leads the review, Finch proposes a plan and Heron challenges it. While Codex builds Flightcheck, an offline release checklist, train a local model to spot missing release requirements. Then try two release IDs to check that each keeps its own results.
+Three AI bots plan an offline release checklist. Finch proposes a solution, Heron challenges it and Kestrel coordinates the review. Watch Codex build the app, then see how to assign a locally fine-tuned model to Heron and test its answers. The demo ends with a fix for a stale approval across two browser tabs.
 
 ## Plybird overview
 
-[![Watch the Plybird overview on YouTube. Build. Train. Release.](media/cover.jpg)](https://activa.studio/plybird/video)
+[![Watch the Plybird overview on YouTube. Build. Train. Release.](media/cover.jpg)](https://youtu.be/t1J1LMxvCZg)
 
-**[Watch the full overview on YouTube](https://activa.studio/plybird/video)** · 2 min 30 sec · [Watch with the visual transcript](https://www.activa.studio/plybird#film)
+**[Watch the full overview on YouTube](https://youtu.be/t1J1LMxvCZg)** · 2 min 30 sec · [Watch with the visual transcript](https://www.activa.studio/plybird#film)
 
-Jump to [setting up AI bots at 0:29](https://www.youtube.com/watch?v=oFKH_IwDdk4&t=29s) · [parallel agents and the terminal at 0:55](https://www.youtube.com/watch?v=oFKH_IwDdk4&t=55s) · [Team Activity at 1:12](https://www.youtube.com/watch?v=oFKH_IwDdk4&t=72s) · [Model Studio at 1:39](https://www.youtube.com/watch?v=oFKH_IwDdk4&t=99s)
+Jump to [setting up AI bots at 0:29](https://www.youtube.com/watch?v=t1J1LMxvCZg&t=29s) · [parallel agents and the terminal at 0:55](https://www.youtube.com/watch?v=t1J1LMxvCZg&t=55s) · [Team Activity at 1:12](https://www.youtube.com/watch?v=t1J1LMxvCZg&t=72s) · [Model Studio at 1:39](https://www.youtube.com/watch?v=t1J1LMxvCZg&t=99s)
 
 ## One fix across several threads
 
@@ -57,10 +57,10 @@ Teach a model to flag a missing approval in a release review. LoRA trains a smal
 
 For offline viewing, download a video and the matching English captions.
 
-| Video | 1080p MP4 | Captions |
+| Video | MP4 | Captions |
 | --- | --- | --- |
-| Watch Plybird in Action · 8 min 19 sec | [Download 40 MB](https://www.activa.studio/assets/plybird/flightcheck.mp4?v=30e4b2cdf3) | [English VTT](https://www.activa.studio/assets/plybird/flightcheck-en.vtt?v=ee52595f62) |
-| Plybird overview · 2 min 30 sec | [Download 49 MB](https://www.activa.studio/assets/plybird/refresh/build75/overview-v25/Plybird-Overview.mp4?v=4dcb6bbb1f) | [English VTT](https://www.activa.studio/assets/plybird/refresh/build75/overview-v25/plybird-en.vtt?v=15bfebc5b1) |
+| Watch Plybird in Action · 6 min 9 sec | [Download 4K · 85 MB](https://www.activa.studio/assets/plybird/flightcheck.mp4?v=f9190a703d) | [English VTT](https://www.activa.studio/assets/plybird/flightcheck-en.vtt?v=158e456384) |
+| Plybird overview · 2 min 30 sec | [Download 1080p · 50 MB](https://www.activa.studio/assets/plybird/refresh/build75/overview-v26/Plybird-Overview.mp4?v=942ccdebf3) | [English VTT](https://www.activa.studio/assets/plybird/refresh/build75/overview-v26/plybird-en.vtt?v=15bfebc5b1) |
 | Team Activity · 24 sec | [Download 7 MB](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Team-Activity.mp4) | [English VTT](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Team-Activity.vtt) |
 
 The short clip follows a separate example. A calendar app’s Save button gets cut off at larger text sizes. [Compare two proposed fixes on Mac](media/mac-compare.png) and [see the missing screenshot request in Decision Center on iPhone](media/iphone-decision.png).
