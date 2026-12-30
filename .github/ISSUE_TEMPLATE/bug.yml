@@ -12,8 +12,11 @@ body:
       label: Where did you see the problem?
       options:
         - Mac
+        - Windows
+        - Linux
         - iPhone
         - iPad
+        - Android
         - Pairing or sync between devices
         - Website or beta registration
         - Other
@@ -30,8 +33,8 @@ body:
       label: What were you doing?
       description: List the steps we can try with a sample project.
       placeholder: |
-        1. Open Team Activity on the Mac.
-        2. Select a request on the paired iPhone.
+        1. Open Team Activity on the computer.
+        2. Select a request on the paired phone.
     validations:
       required: true
   - type: textarea
