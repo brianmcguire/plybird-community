@@ -1,6 +1,8 @@
 # Plybird
 
-Plybird is a multi-agent IDE. Run coding agents side by side in separate Git worktrees, review their changes and pick up the same thread on a paired device. In Model Studio, you can fine-tune a model on your own hardware and give it to a bot. [Watch the 36-second local AI demo](https://youtu.be/bwy1Z_q0XtQ).
+Plybird is a multi-agent IDE. Run coding agents in separate Git worktrees, review their changes and pick up the same thread on a paired device. In Model Studio, fine-tune an open-weight model on your own hardware and assign it to a bot. [Watch the 36-second local AI demo](https://youtu.be/bwy1Z_q0XtQ).
+
+**New in the build 104 preview** · [Carry a decision between models](#shared-project-memory) · [Teach from a correction](#teach-from-a-correction) · [Follow the screenshot guide](docs/project-memory-and-model-studio.md)
 
 The beta waitlist covers **Mac, Windows, Linux, iPhone, iPad and Android**. [Check access for your platform](#platforms-and-beta-access).
 
@@ -16,6 +18,21 @@ Claude Code finds a bug and OpenAI Codex picks up the fix in the same thread. Ke
 
 Jump to [browser annotations at 0:22](https://youtu.be/VxyygnvvhJA?t=22) · [Daily Brief at 0:29](https://youtu.be/VxyygnvvhJA?t=29) · [model training at 0:40](https://youtu.be/VxyygnvvhJA?t=40) · [before and after fine-tuning at 0:51](https://youtu.be/VxyygnvvhJA?t=51)
 
+## Shared project memory
+
+The tests passed. Can we ship? If your team requires a reviewer’s approval, save that rule once in **Project memory**. When you switch from Codex to a local model like Qwen, you can bring the rule into another thread in the same project.
+
+<p>
+  <a href="media/mac-memory.png"><img src="media/mac-memory.png" width="66%" alt="Project memory on Mac. A release rule is selected for Claude Code. A local-only note is unavailable."></a>
+  <a href="media/iphone-remember.png"><img src="media/iphone-remember.png" width="30%" alt="Remember in project on iPhone. Edit a copy of the release rule and choose whether to restrict it to local models."></a>
+</p>
+
+Choose up to four notes, check which model will receive them and select **Attach to next message**. Only that request gets the notes. **Local models only** keeps a note out of cloud requests. Saving a note doesn’t train a model.
+
+In a build 104 test, we passed a fictional project detail from Codex to Qwen on a DGX Spark, then tried the reverse. In both directions the receiving model recalled the detail only on the message with the note attached.
+
+[Try it in two threads](docs/project-memory-and-model-studio.md#use-a-note-in-another-thread) · [iPhone Duo](media/duo-memory.png) · [iPad](media/ipad-memory.png) · [Project memory help](https://www.activa.studio/plybird-support#project-memory)
+
 ## Platforms and beta access
 
 [Join the waitlist](https://www.activa.studio/plybird#beta) and choose your platform. Access is by invitation only. We’ll email you if you’re selected. You don’t need a GitHub account.
@@ -29,7 +46,7 @@ Jump to [browser annotations at 0:22](https://youtu.be/VxyygnvvhJA?t=22) · [Dai
 | **iPad** (iPadOS) | Open your TestFlight invitation on your iPad. |
 | **Android** | Android 10 or later. The Plybird Direct APK requires a separate invitation. Google Play internal testing requires an approved Google account. |
 
-Features vary by platform. [See current availability and installation details](https://www.activa.studio/plybird-downloads).
+The Project memory and teaching previews show build 104 on Mac and paired Apple devices. Features vary by platform and build. [See current availability and installation details](https://www.activa.studio/plybird-downloads).
 
 ## Plybird overview
 
@@ -47,26 +64,21 @@ Three AI bots plan an offline release checklist. Finch proposes a solution, Hero
 
 ## One fix across several threads
 
-A hiker saves a map in Ridgeway, a sample trail app. The moment the phone loses signal, the map goes blank. Claude Code spots a network check that runs too early. Codex changes the app to open the saved map first. You can watch the tests run in the terminal alongside both conversations.
+In a sample trail app, saved maps go blank offline. Claude Code finds a network check that runs too early. Codex changes the app to load the saved map first. OpenClaw and Hermes suggest tests, and Kestrel, Plybird’s project manager bot, pulls the ideas together.
 
-[![Codex works on the offline fix, Claude Code tests an interrupted download and Bash shows eight passing checks](media/mac-terminal.png)](media/mac-terminal.png)
+[![Claude Code hands the thread to Codex. OpenClaw, Hermes and Kestrel propose offline tests.](media/mac-threads.png)](media/mac-threads.png)
 
-[See the handoff](media/mac-threads.png) · [Open the four-thread view](media/mac-four-threads.png) · [Check overlapping edits in Merge Radar](media/mac-radar.png)
+[Follow the handoff on iPhone](media/iphone-threads.png) · [See the workspace beside the thread on iPhone Duo](media/duo-threads.png) · [Browse projects and threads](docs/project-memory-and-model-studio.md#find-a-thread)
+
+[Run tests in the terminal](media/mac-terminal.png) · [Open four threads](media/mac-four-threads.png) · [Check overlapping edits in Merge Radar](media/mac-radar.png)
 
 ## See what still needs your attention
 
-Kestrel, Plybird’s AI project manager, asks two specialists to review the fix. Heron spots a gap in the tests. Nobody has reopened the app in airplane mode. Finch suggests asking Iris to try it on her phone.
+Kestrel’s **Daily Brief** shows open work, blockers and pull requests that need attention. In the FlightCheck App example, checks failed and PR #42 has a merge conflict. Choose **PR #42** to inspect the pull request or **Open task** to review the release checklist. Opening the task leaves the decision with you.
 
-[![Team Activity on Mac shows Kestrel bringing together findings from Heron and Finch](media/mac-activity.png)](media/mac-activity.png)
+[![Kestrel’s morning brief with a failed check, a merge conflict and links to the task, pull request and board](media/mac-daily-brief.png)](media/mac-daily-brief.png)
 
-[Set up the project bots](media/mac-bots.png) · [Follow the thread on iPhone](media/iphone-threads.png)
-
-On a paired phone, open **Needs you** to find pending reviews. The wider iPhone Duo layout shows Heron’s assignment and the steps behind the recommendation.
-
-<p>
-  <a href="media/duo-member.png"><img src="media/duo-member.png" width="73%" alt="Heron’s assignment, review steps and handoff to Kestrel on the wide iPhone Duo layout"></a>
-  <a href="media/iphone-needs.png"><img src="media/iphone-needs.png" width="23.5%" alt="Needs you on iPhone lists the saved map fix and the airplane mode test"></a>
-</p>
+[Set up project bots](media/mac-bots.png) · [See Team Activity](media/mac-activity.png) · [Inspect a bot’s assignment](media/duo-member.png) · [Open Needs you on iPhone](media/iphone-needs.png)
 
 ## Fine-tune a model in Model Studio
 
@@ -78,14 +90,31 @@ The tests pass, but nobody has reviewed the code. Watch Heron, Plybird’s relea
 
 For this demo, we fine-tuned **SmolLM2-135M-Instruct**, an open-weight model, on an NVIDIA DGX Spark using 4-bit QLoRA. On a separate set of eight free-form questions, exact matches went from **0/8 to 6/8**.
 
-You can train a LoRA adapter on an Apple silicon Mac or a Linux host with a supported NVIDIA GPU. The adapter keeps the original model weights intact. The screenshots below show a separate Mac training run and how to monitor it from a paired iPhone.
+### Teach from a correction
+
+If a model keeps saying “Ship it” when a review is missing, choose **Teach** beside the reply. Correct a copy of the answer, review it and save it to a **Teaching draft**. The original conversation stays intact.
+
+<p>
+  <a href="media/mac-teach.png"><img src="media/mac-teach.png" width="63%" alt="Model Studio teaching draft on Mac with one corrected release answer, an Add test button and Plan with Kestrel."></a>
+  <a href="media/duo-plan.png"><img src="media/duo-plan.png" width="33%" alt="On iPhone Duo, Kestrel suggests practicing exceptions and keeping separate tests for the release decision."></a>
+</p>
+
+**Plan with Kestrel** walks you through six questions on your device. Add at least four examples and one separate test to unlock **Review dataset**. You decide when to save the dataset and start training.
+
+[Explore Model Studio](media/mac-studio.png) · [Find a model on Hugging Face](media/duo-discover.png) · [Go from a correction to a tested model](docs/project-memory-and-model-studio.md#build-a-teaching-draft)
+
+### Compare results before assigning a bot
+
+Train a LoRA adapter on an Apple silicon Mac or a Linux computer with a supported NVIDIA GPU. The adapter keeps the original model weights intact. Compare both models on questions you held back, then use **Deployments → Bots** to assign the version you prefer.
+
+These screenshots show a separate Mac training run and the controls on a paired iPhone.
 
 <p>
   <a href="media/mac-training.png"><img src="media/mac-training.png" width="73%" alt="Model Studio on Mac shows a sample LoRA run with a training loss chart"></a>
   <a href="media/iphone-training.png"><img src="media/iphone-training.png" width="23%" alt="Remote controls for a sample training run on a paired Mac, viewed from iPhone"></a>
 </p>
 
-*Screenshots show fictional projects on Mac and in the iOS Simulator. Training screens illustrate separate sample runs. Select any image to see it full size.*
+*Screenshots use fictional projects from several beta builds. Select a screenshot to see it full size. [Browse the screenshot guide](docs/project-memory-and-model-studio.md).*
 
 <details>
 <summary><strong>Video downloads, captions and credits</strong></summary>
@@ -102,7 +131,7 @@ For offline viewing, download a video and the matching English captions.
 
 The Team Activity clip follows a separate example. A calendar app’s Save button gets cut off at larger text sizes. [Compare two proposed fixes on Mac](media/mac-compare.png) and [see the missing screenshot request in Decision Center on iPhone](media/iphone-decision.png).
 
-The quick demo features “Dash.” The tutorial and overview use original music created with OpenAI Sound. The overview includes a training diagram rendered with [Archify](media/Archify-credit.txt) and an icon from [Lobe Icons](media/LICENSE-LobeIcons.txt).
+The quick demo features “Dash.” The tutorial and overview use original music created with OpenAI Sound. The overview includes a training diagram rendered with [Archify](media/Archify-credit.txt) and an icon from [Lobe Icons](media/LICENSE-LobeIcons.txt). The handoff screenshots include the [OpenClaw logo](media/OpenClaw-LICENSE.txt).
 
 </details>
 
