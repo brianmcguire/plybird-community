@@ -1,6 +1,6 @@
 # Plybird
 
-Plybird is a multi-agent IDE. Run coding agents side by side in separate Git worktrees, review their changes and pick up the same thread on a paired device. In Model Studio, you can fine-tune a model on your own hardware and give it to a bot.
+Plybird is a multi-agent IDE. Run coding agents side by side in separate Git worktrees, review their changes and pick up the same thread on a paired device. In Model Studio, you can fine-tune a model on your own hardware and give it to a bot. [Watch the 36-second local AI demo](https://youtu.be/bwy1Z_q0XtQ).
 
 The beta waitlist covers **Mac, Windows, Linux, iPhone, iPad and Android**. [Check access for your platform](#platforms-and-beta-access).
 
@@ -70,7 +70,15 @@ On a paired phone, open **Needs you** to find pending reviews. The wider iPhone 
 
 ## Fine-tune a model in Model Studio
 
-Teach a model to flag a missing approval in a release review. LoRA trains a small adapter from example reviews while keeping the original model intact. Train on an Apple silicon Mac or a Linux host with a supported NVIDIA GPU, such as DGX Spark. The screenshots below show a Mac training run and an example of monitoring progress from a paired iPhone.
+[![Watch the local fine-tuning demo. SmolLM2 goes from zero to six exact matches on eight test prompts.](media/plybird-local-ai.jpg)](https://youtu.be/bwy1Z_q0XtQ)
+
+**[Local AI in action · 0:36](https://youtu.be/bwy1Z_q0XtQ)** · [Watch the YouTube Short](https://www.youtube.com/shorts/nIfqcNjMb2Q) · [Watch with chapters and a transcript](https://www.activa.studio/plybird#model-studio)
+
+The tests pass, but nobody has reviewed the code. Watch Heron, Plybird’s release review bot, flag the missing review in a sample checklist. Change just that entry to **PASS** and Heron’s recommendation changes from **HOLD** to **READY**. You decide whether to ship.
+
+For this demo, we fine-tuned **SmolLM2-135M-Instruct**, an open-weight model, on an NVIDIA DGX Spark using 4-bit QLoRA. On a separate set of eight free-form questions, exact matches went from **0/8 to 6/8**.
+
+You can train a LoRA adapter on an Apple silicon Mac or a Linux host with a supported NVIDIA GPU. The adapter keeps the original model weights intact. The screenshots below show a separate Mac training run and how to monitor it from a paired iPhone.
 
 <p>
   <a href="media/mac-training.png"><img src="media/mac-training.png" width="73%" alt="Model Studio on Mac shows a sample LoRA run with a training loss chart"></a>
@@ -87,6 +95,7 @@ For offline viewing, download a video and the matching English captions.
 | Video | MP4 | Captions |
 | --- | --- | --- |
 | Plybird in Action · 1:17 | [Download 1080p · 29 MB](https://www.activa.studio/assets/plybird/plybird-in-action.mp4?v=f069c3a5e6) | [English VTT](https://www.activa.studio/assets/plybird/plybird-in-action.en.vtt?v=756a2b899a) |
+| Local AI in action · 0:36 | [Download square video · 17 MB](https://www.activa.studio/assets/plybird/model-studio.mp4?v=37af63651d) | [English VTT](https://www.activa.studio/assets/plybird/model-studio.en.vtt?v=c7d22898d8) |
 | Full tutorial · 6:09 | [Download 4K · 85 MB](https://www.activa.studio/assets/plybird/flightcheck.mp4?v=f9190a703d) | [English VTT](https://www.activa.studio/assets/plybird/flightcheck-en.vtt?v=158e456384) |
 | Plybird overview · 2:30 | [Download 1080p · 50 MB](https://www.activa.studio/assets/plybird/refresh/build75/overview-v26/Plybird-Overview.mp4?v=942ccdebf3) | [English VTT](https://www.activa.studio/assets/plybird/refresh/build75/overview-v26/plybird-en.vtt?v=15bfebc5b1) |
 | Team Activity · 24 sec | [Download 7 MB](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Team-Activity.mp4) | [English VTT](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Team-Activity.vtt) |
