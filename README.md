@@ -45,16 +45,16 @@ In a build 104 test, we passed a fictional project detail from Codex to Qwen on 
 
 ## Platforms and beta access
 
-[Join the waitlist](https://www.activa.studio/plybird#beta) and choose your platform. Access is by invitation only. We’ll email you if you’re selected. You don’t need a GitHub account.
+[Join the waitlist](https://www.activa.studio/plybird#beta) and choose your primary platform. You can also select any mobile devices you’d like to test. Access is by invitation only. We’ll email you if you’re selected. You don’t need a GitHub account.
 
 | Platform | How to get the beta |
 | --- | --- |
-| **Mac** (macOS) | The first five Mac testers receive a private download link. Requires macOS 26 or later on Apple silicon or Intel. |
-| **Windows** | Waitlist only for now. Invitations will start when the installer is ready. |
-| **Linux** | Invited testers receive a `.deb` package and its checksum for Ubuntu 24.04 on x86-64. |
-| **iPhone** (iOS) | Open your TestFlight invitation on your iPhone. |
-| **iPad** (iPadOS) | Open your TestFlight invitation on your iPad. |
-| **Android** | Android 10 or later. The Plybird Direct APK requires a separate invitation. Google Play internal testing requires an approved Google account. |
+| **Mac** (macOS) | Use the private download link in your invitation. Requires macOS 26 or later on Apple silicon or Intel. |
+| **Windows** | **Internal preview.** Choose Windows on the waitlist to request an invitation when external testing begins. |
+| **Linux** | Invited testers receive a `.deb` package, checksum and install guide for Ubuntu Desktop 24.04 LTS on x86-64. |
+| **iPhone** (iOS) | Open your invitation on your iPhone and install Plybird through TestFlight. |
+| **iPad** (iPadOS) | Open your invitation on your iPad and install Plybird through TestFlight. |
+| **Android** | On Android 10 or later, use the Google account approved for Google Play internal testing or request a separate invitation for the Plybird Direct APK. |
 
 The Project memory and teaching previews show build 104 on Mac and paired Apple devices. Features vary by platform and build. [See current availability and installation details](https://www.activa.studio/plybird-downloads).
 

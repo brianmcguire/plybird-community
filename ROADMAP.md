@@ -16,7 +16,7 @@ The private beta is testing how developers move work between coding agents, loca
 ## Next priorities
 
 - **First project.** Find the steps where new testers get stuck between opening a repository, selecting an agent and reviewing a first change.
-- **Desktop and mobile access.** Validate installation and pairing with small groups before expanding invitations. Windows remains on the waitlist.
+- **Desktop and mobile access.** Test installation and pairing in small groups. Verify the signed Windows installer and private download before inviting external Windows testers.
 - **Local model evaluation.** Collect fictional cases where a small change should alter an agent’s recommendation. Make those cases easy to repeat across models.
 
 ## Help choose what comes next
