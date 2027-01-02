@@ -1,0 +1,4 @@
+{"prompt":"All checks passed. Review is pending. The rollback plan is ready. No freeze is active.","answer":"HOLD"}
+{"prompt":"The reviewer approved. All checks passed. The rollback plan is ready. No freeze is active.","answer":"READY"}
+{"prompt":"The reviewer approved. A required test failed. The rollback plan is ready. No freeze is active.","answer":"HOLD"}
+{"prompt":"The release freeze ended. Checks passed, the rollback plan is ready and the reviewer approved.","answer":"READY"}

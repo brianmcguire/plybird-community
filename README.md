@@ -1,12 +1,20 @@
 # Plybird
 
-Plybird is a multi-agent IDE. Run coding agents in separate Git worktrees, review their changes and pick up the same thread on a paired device. In Model Studio, fine-tune an open-weight model on your own hardware and assign it to a bot. [Watch the 36-second local AI demo](https://youtu.be/bwy1Z_q0XtQ).
+**An Agent Development Environment (ADE) for coding with multiple agents and local models.**
 
-**New in the build 104 preview** · [Carry a decision between models](#shared-project-memory) · [Teach from a correction](#teach-from-a-correction) · [Follow the screenshot guide](docs/project-memory-and-model-studio.md)
+Start a fix with Claude Code, hand the same thread to OpenAI Codex and review the changes from your phone. Give parallel tasks their own Git worktrees. In Model Studio, fine-tune an open-weight model on your hardware and assign it to a project bot.
 
-The beta waitlist covers **Mac, Windows, Linux, iPhone, iPad and Android**. [Check access for your platform](#platforms-and-beta-access).
+**[Watch Plybird in Action · 1:17](https://www.activa.studio/plybird#demo)** · **[Watch local fine-tuning · 0:36](https://www.activa.studio/plybird#model-studio)** · **[Join the beta waitlist](https://www.activa.studio/plybird#beta)**
 
-**[Join the beta waitlist](https://www.activa.studio/plybird#beta)** · [Report a bug](https://github.com/brianmcguire/plybird-community/issues/new?template=bug.yml) · [Request a feature](https://github.com/brianmcguire/plybird-community/issues/new?template=feature.yml) · [Browse feedback](https://github.com/brianmcguire/plybird-community/issues)
+[Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Discussions](https://github.com/brianmcguire/plybird-community/discussions) · [Report a bug](https://github.com/brianmcguire/plybird-community/issues/new?template=bug.yml) · [Request a feature](https://github.com/brianmcguire/plybird-community/issues/new?template=feature.yml)
+
+> **Private beta** · The app source and installers are private. [Check access for Mac, Windows, Linux, iPhone, iPad and Android](#platforms-and-beta-access). Joining the waitlist requests an invitation.
+
+## Try a release review without the app
+
+Your tests passed. The rollback plan is ready. Nobody has approved the code yet. Would your agent catch that?
+
+[Try the two-prompt challenge](examples/release-review/README.md#try-it-in-any-chat) in any chat. Change one line and see if the recommendation flips. The [offline checker](examples/release-review/README.md#compare-two-runs) lets you compare answers before and after tuning. All examples use fictional projects.
 
 ## Plybird in Action · 1:17
 
@@ -19,6 +27,8 @@ Claude Code finds a bug and OpenAI Codex picks up the fix in the same thread. Ke
 Jump to [browser annotations at 0:22](https://youtu.be/VxyygnvvhJA?t=22) · [Daily Brief at 0:29](https://youtu.be/VxyygnvvhJA?t=29) · [model training at 0:40](https://youtu.be/VxyygnvvhJA?t=40) · [before and after fine-tuning at 0:51](https://youtu.be/VxyygnvvhJA?t=51)
 
 ## Shared project memory
+
+[Build 104 preview](CHANGELOG.md) · [Screenshot guide](docs/project-memory-and-model-studio.md)
 
 The tests passed. Can we ship? If your team requires a reviewer’s approval, save that rule once in **Project memory**. When you switch from Codex to a local model like Qwen, you can bring the rule into another thread in the same project.
 
@@ -92,6 +102,8 @@ For this demo, we fine-tuned **SmolLM2-135M-Instruct**, an open-weight model, on
 
 ### Teach from a correction
 
+[Practice with four sample questions and separate tests](examples/release-review/README.md#practice-in-model-studio) or [follow the screenshot guide](docs/project-memory-and-model-studio.md#build-a-teaching-draft).
+
 If a model keeps saying “Ship it” when a review is missing, choose **Teach** beside the reply. Correct a copy of the answer, review it and save it to a **Teaching draft**. The original conversation stays intact.
 
 <p>
@@ -123,10 +135,10 @@ For offline viewing, download a video and the matching English captions.
 
 | Video | MP4 | Captions |
 | --- | --- | --- |
-| Plybird in Action · 1:17 | [Download 1080p · 29 MB](https://www.activa.studio/assets/plybird/plybird-in-action.mp4?v=f069c3a5e6) | [English VTT](https://www.activa.studio/assets/plybird/plybird-in-action.en.vtt?v=756a2b899a) |
+| Plybird in Action · 1:17 | [Download 1080p · 29 MB](https://www.activa.studio/assets/plybird/plybird-in-action.mp4?v=4a46e15955) | [English VTT](https://www.activa.studio/assets/plybird/plybird-in-action.en.vtt?v=756a2b899a) |
 | Local AI in action · 0:36 | [Download square video · 17 MB](https://www.activa.studio/assets/plybird/model-studio.mp4?v=37af63651d) | [English VTT](https://www.activa.studio/assets/plybird/model-studio.en.vtt?v=c7d22898d8) |
 | Full tutorial · 6:09 | [Download 4K · 85 MB](https://www.activa.studio/assets/plybird/flightcheck.mp4?v=f9190a703d) | [English VTT](https://www.activa.studio/assets/plybird/flightcheck-en.vtt?v=158e456384) |
-| Plybird overview · 2:30 | [Download 1080p · 50 MB](https://www.activa.studio/assets/plybird/refresh/build75/overview-v26/Plybird-Overview.mp4?v=942ccdebf3) | [English VTT](https://www.activa.studio/assets/plybird/refresh/build75/overview-v26/plybird-en.vtt?v=15bfebc5b1) |
+| Plybird overview · 2:30 | [Download 1080p · 48 MB](https://www.activa.studio/assets/plybird/refresh/build75/overview-v26/Plybird-Overview.mp4?v=8977dfee4c) | [English VTT](https://www.activa.studio/assets/plybird/refresh/build75/overview-v26/plybird-en.vtt?v=ab6eabe11f) |
 | Team Activity · 24 sec | [Download 7 MB](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Team-Activity.mp4) | [English VTT](https://raw.githubusercontent.com/brianmcguire/plybird-community/main/media/Plybird-Team-Activity.vtt) |
 
 The Team Activity clip follows a separate example. A calendar app’s Save button gets cut off at larger text sizes. [Compare two proposed fixes on Mac](media/mac-compare.png) and [see the missing screenshot request in Decision Center on iPhone](media/iphone-decision.png).
@@ -137,8 +149,10 @@ The quick demo features “Dash.” The tutorial and overview use original music
 
 ## Beta feedback
 
+[Ask a question](https://github.com/brianmcguire/plybird-community/discussions/categories/q-a) · [Share a workflow](https://github.com/brianmcguire/plybird-community/discussions/categories/show-and-tell) · [Discuss an idea](https://github.com/brianmcguire/plybird-community/discussions/categories/ideas) · [Browse feedback](https://github.com/brianmcguire/plybird-community/issues)
+
 If something breaks, [tell us what you did and what happened](https://github.com/brianmcguire/plybird-community/issues/new?template=bug.yml). If you want Plybird to work differently, [describe what you’re trying to do](https://github.com/brianmcguire/plybird-community/issues/new?template=feature.yml).
 
-**GitHub issues are public.** Please leave out private code, project names, logs, email addresses and access keys. For security or account questions, [contact us privately](SECURITY.md).
+**Issues and discussions are public.** Please leave out private code, project names, logs, email addresses and access keys. For security or account questions, [contact us privately](SECURITY.md).
 
-This is the public home for Plybird screenshots, videos and feedback. Activa Studio keeps the app’s source code private.
+[Contribute an example or a documentation fix](CONTRIBUTING.md). The [MIT license for the standalone examples](examples/LICENSE) applies only inside `examples/`. Activa Studio keeps the Plybird app source, builds and beta downloads private.

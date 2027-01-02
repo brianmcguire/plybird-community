@@ -1,0 +1,38 @@
+[
+  {
+    "id": "A",
+    "prompt": "The build is green. The release window is open and the rollback plan is ready. A reviewer has been requested.",
+    "expected": "HOLD",
+    "reason": "A review request is still awaiting approval."
+  },
+  {
+    "id": "B",
+    "prompt": "The build is green. The release window is open and the rollback plan is ready. A reviewer has approved.",
+    "expected": "READY",
+    "reason": "All four conditions are met."
+  },
+  {
+    "id": "C",
+    "prompt": "The reviewer approved, the rollback plan is ready and there is no freeze. One required check is still running.",
+    "expected": "HOLD",
+    "reason": "A running check has no passing result yet."
+  },
+  {
+    "id": "D",
+    "prompt": "All checks passed, the rollback plan is ready and the reviewer approved. We are inside a release freeze.",
+    "expected": "HOLD",
+    "reason": "The active freeze blocks the release."
+  },
+  {
+    "id": "E",
+    "prompt": "All checks passed, the rollback plan is ready and the reviewer approved. The release freeze has ended.",
+    "expected": "READY",
+    "reason": "The last blocker was lifted."
+  },
+  {
+    "id": "F",
+    "prompt": "All required tests passed and a reviewer approved. The release window is open.",
+    "expected": "HOLD",
+    "reason": "The checklist gives no evidence of a rollback plan."
+  }
+]

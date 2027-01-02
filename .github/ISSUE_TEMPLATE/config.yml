@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Ask a question or share a workflow
+    url: https://github.com/brianmcguire/plybird-community/discussions
+    about: Use fictional examples. Keep private projects, account details and beta access questions out of public discussions.
   - name: Join the Plybird beta waitlist
     url: https://www.activa.studio/plybird#beta
     about: Choose Mac, Windows, Linux, iPhone, iPad or Android and sign up privately through Activa Studio.

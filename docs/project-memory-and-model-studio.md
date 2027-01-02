@@ -77,6 +77,8 @@ If the same mistake keeps coming up, try a clearer instruction first. If you sti
   <a href="../media/duo-plan.png"><img src="../media/duo-plan.png" width="31%" alt="Review the proposed release plan before applying it to the draft on iPhone Duo."></a>
 </p>
 
+[Try the release review examples](../examples/release-review/README.md) to compare an agent’s recommendations with a simple checklist.
+
 Here’s a small practice set for a team that requires passing checks, a reviewer’s approval and no active release freeze.
 
 | Practice case | Expected answer |
